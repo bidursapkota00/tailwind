@@ -1,5 +1,9 @@
 # Complete TailwindCSS Guide
 
+![Bidur Sapkota](https://www.bidursapkota.com.np/_next/image?url=%2Fimages%2Fprofile3.png&w=48&q=75 "Bidur Sapkota - Developer")&nbsp;[Bidur Sapkota](https://www.bidursapkota.com.np/)
+
+![TailwindCSS with Portfolio Project Guide by Bidur Sapkota](/images/8-tailwind-css-guide.jpg "TailwindCSS with Portfolio Project Guide – Blog by Bidur Sapkota")
+
 ## Table of Contents
 
 1. [Setup via CDN](#setup-via-cdn)
@@ -29,6 +33,10 @@
 25. [Theming](#theming)
 26. [Animation](#animation)
 27. [Portfolio Website](#portfolio-website)
+
+## Portfolio Project Output
+
+![Portfolio Project Output by Bidur Sapkota](/images/portfolio-output.jpg "Portfolio Project Output – Blog by Bidur Sapkota")
 
 ---
 
@@ -1296,93 +1304,6 @@ Create `index.html`:
 
 ---
 
-### Sidebar Navigation
-
-Add before closing `</body>` tag:
-
-```html
-<!-- Sidebar Hamburger -->
-<nav class="fixed top-0 left-0 z-50">
-  <div
-    class="p-[30px_15px] cursor-pointer transition-transform duration-500 md:hidden"
-    id="hamburger"
-  >
-    <div class="flex flex-col justify-between w-[30px] h-[15px]">
-      <div class="w-[30px] h-[2px] bg-black"></div>
-      <div class="w-[30px] h-[2px] bg-black"></div>
-      <div class="w-[30px] h-[2px] bg-black"></div>
-    </div>
-  </div>
-
-  <!-- Sidebar Content -->
-  <div
-    class="w-[300px] h-screen bg-[#f2f3f7] fixed top-0 -left-[300px] md:left-0 overflow-y-scroll transition-transform duration-500 flex flex-col items-center z-50"
-    id="sidebarContent"
-  >
-    <img
-      class="w-[150px] h-[150px] object-cover rounded-full mt-[50px] mb-[30px]"
-      src="images/profile.png"
-      alt="Profile Image"
-    />
-
-    <h1
-      class="text-[22px] text-black mb-[7.5px] font-playfair font-bold capitalize"
-    >
-      Bidur Sapkota
-    </h1>
-
-    <h2 class="text-[12px] font-normal uppercase">
-      <span class="text-primary">Developer</span>
-      <span class="text-black/70"> in Nepal</span>
-    </h2>
-
-    <ul class="flex flex-col items-center mt-[30px] mb-[50px]">
-      <a
-        href="#hero"
-        class="text-[12px] tracking-wider p-[2px] mb-[10px] uppercase text-black/70 relative cursor-pointer hover:after:w-[120%] after:content-[''] after:w-0 after:h-[1px] after:bg-primary after:absolute after:top-[calc(100%+2px)] after:left-1/2 after:-translate-x-1/2 after:transition-all after:ease-in after:duration-200"
-      >
-        home
-      </a>
-      <a
-        href="#about"
-        class="text-[12px] tracking-wider p-[2px] mb-[10px] uppercase text-black/70 relative cursor-pointer hover:after:w-[120%] after:content-[''] after:w-0 after:h-[1px] after:bg-primary after:absolute after:top-[calc(100%+2px)] after:left-1/2 after:-translate-x-1/2 after:transition-all after:ease-in after:duration-200"
-      >
-        about
-      </a>
-      <a
-        href="#skills"
-        class="text-[12px] tracking-wider p-[2px] mb-[10px] uppercase text-black/70 relative cursor-pointer hover:after:w-[120%] after:content-[''] after:w-0 after:h-[1px] after:bg-primary after:absolute after:top-[calc(100%+2px)] after:left-1/2 after:-translate-x-1/2 after:transition-all after:ease-in after:duration-200"
-      >
-        skills
-      </a>
-      <a
-        href="#contact"
-        class="text-[12px] tracking-wider p-[2px] mb-[10px] uppercase text-black/70 relative cursor-pointer hover:after:w-[120%] after:content-[''] after:w-0 after:h-[1px] after:bg-primary after:absolute after:top-[calc(100%+2px)] after:left-1/2 after:-translate-x-1/2 after:transition-all after:ease-in after:duration-200"
-      >
-        contact
-      </a>
-    </ul>
-
-    <p class="px-5 mb-[30px] text-black/50 text-center text-[12px] leading-[2]">
-      &copy; 2024 All rights reserved | Made with &#128150; by
-      <span class="text-primary">Bidur</span>
-    </p>
-  </div>
-</nav>
-
-<script>
-  const hamburger = document.getElementById("hamburger");
-  const sidebarContent = document.getElementById("sidebarContent");
-
-  hamburger.addEventListener("click", () => {
-    hamburger.classList.toggle("translate-x-[300px]");
-    sidebarContent.classList.toggle("translate-x-[300px]");
-  });
-</script>
-```
-
----
-
 ### Hero Section
 
 Add after the opening `<body>` tag:
@@ -1758,4 +1679,91 @@ Add after the opening `<body>` tag:
     </button>
   </form>
 </section>
+```
+
+---
+
+### Sidebar Navigation
+
+Add before closing `</body>` tag:
+
+```html
+<!-- Sidebar Hamburger -->
+<nav class="fixed top-0 left-0 z-50">
+  <div
+    class="p-[30px_15px] cursor-pointer transition-transform duration-500 md:hidden"
+    id="hamburger"
+  >
+    <div class="flex flex-col justify-between w-[30px] h-[15px]">
+      <div class="w-[30px] h-[2px] bg-black"></div>
+      <div class="w-[30px] h-[2px] bg-black"></div>
+      <div class="w-[30px] h-[2px] bg-black"></div>
+    </div>
+  </div>
+
+  <!-- Sidebar Content -->
+  <div
+    class="w-[300px] h-screen bg-[#f2f3f7] fixed top-0 -left-[300px] md:left-0 overflow-y-scroll transition-transform duration-500 flex flex-col items-center z-50"
+    id="sidebarContent"
+  >
+    <img
+      class="w-[150px] h-[150px] object-cover rounded-full mt-[50px] mb-[30px]"
+      src="images/profile.png"
+      alt="Profile Image"
+    />
+
+    <h1
+      class="text-[22px] text-black mb-[7.5px] font-playfair font-bold capitalize"
+    >
+      Bidur Sapkota
+    </h1>
+
+    <h2 class="text-[12px] font-normal uppercase">
+      <span class="text-primary">Developer</span>
+      <span class="text-black/70"> in Nepal</span>
+    </h2>
+
+    <ul class="flex flex-col items-center mt-[30px] mb-[50px]">
+      <a
+        href="#hero"
+        class="text-[12px] tracking-wider p-[2px] mb-[10px] uppercase text-black/70 relative cursor-pointer hover:after:w-[120%] after:content-[''] after:w-0 after:h-[1px] after:bg-primary after:absolute after:top-[calc(100%+2px)] after:left-1/2 after:-translate-x-1/2 after:transition-all after:ease-in after:duration-200"
+      >
+        home
+      </a>
+      <a
+        href="#about"
+        class="text-[12px] tracking-wider p-[2px] mb-[10px] uppercase text-black/70 relative cursor-pointer hover:after:w-[120%] after:content-[''] after:w-0 after:h-[1px] after:bg-primary after:absolute after:top-[calc(100%+2px)] after:left-1/2 after:-translate-x-1/2 after:transition-all after:ease-in after:duration-200"
+      >
+        about
+      </a>
+      <a
+        href="#skills"
+        class="text-[12px] tracking-wider p-[2px] mb-[10px] uppercase text-black/70 relative cursor-pointer hover:after:w-[120%] after:content-[''] after:w-0 after:h-[1px] after:bg-primary after:absolute after:top-[calc(100%+2px)] after:left-1/2 after:-translate-x-1/2 after:transition-all after:ease-in after:duration-200"
+      >
+        skills
+      </a>
+      <a
+        href="#contact"
+        class="text-[12px] tracking-wider p-[2px] mb-[10px] uppercase text-black/70 relative cursor-pointer hover:after:w-[120%] after:content-[''] after:w-0 after:h-[1px] after:bg-primary after:absolute after:top-[calc(100%+2px)] after:left-1/2 after:-translate-x-1/2 after:transition-all after:ease-in after:duration-200"
+      >
+        contact
+      </a>
+    </ul>
+
+    <p class="px-5 mb-[30px] text-black/50 text-center text-[12px] leading-[2]">
+      &copy; 2024 All rights reserved | Made with &#128150; by
+      <span class="text-primary">Bidur</span>
+    </p>
+  </div>
+</nav>
+
+<script>
+  const hamburger = document.getElementById("hamburger");
+  const sidebarContent = document.getElementById("sidebarContent");
+
+  hamburger.addEventListener("click", () => {
+    hamburger.classList.toggle("translate-x-[300px]");
+    sidebarContent.classList.toggle("translate-x-[300px]");
+  });
+</script>
 ```
