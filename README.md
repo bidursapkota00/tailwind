@@ -28,6 +28,7 @@
 24. [Media Query](#media-query)
 25. [Theming](#theming)
 26. [Animation](#animation)
+27. [Portfolio Website](#portfolio-website)
 
 ---
 
@@ -50,6 +51,10 @@ Add the Play CDN script tag to the `<head>` of your HTML file, and start using T
   </body>
 </html>
 ```
+
+---
+
+---
 
 ---
 
@@ -88,6 +93,10 @@ Colors range from 50 (lightest) to 950 (darkest):
 
 ---
 
+---
+
+---
+
 ## Height and Width
 
 Control the dimensions of elements using height and width utilities.
@@ -119,6 +128,10 @@ Control the dimensions of elements using height and width utilities.
 <!-- Min/Max Dimensions -->
 <div class="min-w-0 max-w-sm min-h-0 max-h-64">Constrained dimensions</div>
 ```
+
+---
+
+---
 
 ---
 
@@ -157,6 +170,10 @@ Add borders with various styles, widths, and colors.
 
 ---
 
+---
+
+---
+
 ## Margin
 
 Control the margin (external spacing) of elements.
@@ -187,6 +204,10 @@ Control the margin (external spacing) of elements.
 
 ---
 
+---
+
+---
+
 ## Padding
 
 Control the padding (internal spacing) of elements.
@@ -213,6 +234,10 @@ Control the padding (internal spacing) of elements.
 
 ---
 
+---
+
+---
+
 ## Box Sizing
 
 Control how the total width and height of elements are calculated.
@@ -234,6 +259,10 @@ Control how the total width and height of elements are calculated.
 
 ---
 
+---
+
+---
+
 ## Block vs Inline
 
 Understanding the difference between block and inline elements.
@@ -243,12 +272,20 @@ Understanding the difference between block and inline elements.
 - Take up full width available
 - Start on new line
 - Can have width, height, margin, and padding
+- Examples: `<div>`, `<h1>-<h6>`, `<p>`, `<li>`, `<hr>`
 
 ### Inline Elements
 
 - Take up only necessary width
 - Don't break to new line
 - Cannot have width/height set
+- Examples: `<a>`, `<span>`, `<strong>`
+
+### Inline-Block Elements
+
+- Only take up as much width as necessary but Width and height properties can be set
+- Combines features of both block and inline elments
+- Examples: `<img>`, `<button>`, `<input>`
 
 ### Examples
 
@@ -267,6 +304,10 @@ Understanding the difference between block and inline elements.
 
 ---
 
+---
+
+---
+
 ## Display Property
 
 Control the display behavior of elements.
@@ -275,7 +316,7 @@ Control the display behavior of elements.
 
 - `block` - Block-level element
 - `inline` - Inline element
-- `inline-block` - Inline element with block properties
+- `inline-block` - Inline element with block properties (flows inline but accepts width/height)
 - `flex` - Flexbox container
 - `grid` - Grid container
 - `hidden` - Hide element
@@ -294,6 +335,10 @@ Control the display behavior of elements.
 <div class="hidden">Hidden element</div>
 <div class="block sm:hidden">Visible on mobile, hidden on larger screens</div>
 ```
+
+---
+
+---
 
 ---
 
@@ -326,6 +371,10 @@ Create rounded corners on elements.
 <div class="rounded-sm bg-indigo-200 p-2">Small rounding</div>
 <div class="rounded-xl bg-pink-200 p-2">Extra large rounding</div>
 ```
+
+---
+
+---
 
 ---
 
@@ -369,6 +418,10 @@ Control text appearance, alignment, and behavior.
 <!-- Text Overflow -->
 <p class="w-32 truncate">This text will be truncated with ellipsis</p>
 ```
+
+---
+
+---
 
 ---
 
@@ -421,6 +474,10 @@ Control typography including font family, size, weight, and style.
 
 ---
 
+---
+
+---
+
 ## Centering Elements
 
 Various methods to center elements horizontally and vertically.
@@ -468,6 +525,10 @@ Various methods to center elements horizontally and vertically.
 
 ---
 
+---
+
+---
+
 ## Background Images
 
 Apply and control background images on elements.
@@ -506,6 +567,10 @@ Apply and control background images on elements.
 
 ---
 
+---
+
+---
+
 ## RGBA and Opacity
 
 Control transparency and opacity of elements.
@@ -532,6 +597,10 @@ Control transparency and opacity of elements.
 <div class="text-green-600/75">Text with 75% opacity</div>
 <div class="border border-purple-400/30">Border with 30% opacity</div>
 ```
+
+---
+
+---
 
 ---
 
@@ -579,6 +648,10 @@ Create beautiful gradient backgrounds.
 
 ---
 
+---
+
+---
+
 ## Shadows
 
 Add depth with box shadows and drop shadows.
@@ -609,6 +682,10 @@ Add depth with box shadows and drop shadows.
 <div class="shadow-lg shadow-blue-500/50 bg-white p-4 m-4">Blue shadow</div>
 <div class="shadow-xl shadow-red-500/25 bg-white p-4 m-4">Red shadow</div>
 ```
+
+---
+
+---
 
 ---
 
@@ -663,6 +740,10 @@ Style elements based on their state or position.
   <p class="group-hover:text-gray-600">This text changes too</p>
 </div>
 ```
+
+---
+
+---
 
 ---
 
@@ -722,6 +803,10 @@ Create smooth animations between state changes.
 
 ---
 
+---
+
+---
+
 ## Positioning
 
 Control element positioning with static, relative, absolute, fixed, and sticky positioning.
@@ -769,6 +854,10 @@ Control element positioning with static, relative, absolute, fixed, and sticky p
 
 ---
 
+---
+
+---
+
 ## Pseudo Elements
 
 Style pseudo elements like ::before and ::after.
@@ -812,6 +901,10 @@ Style pseudo elements like ::before and ::after.
   <div class="relative z-10">Content with overlay</div>
 </div>
 ```
+
+---
+
+---
 
 ---
 
@@ -879,6 +972,10 @@ Create flexible, responsive layouts using flexbox.
 
 ---
 
+---
+
+---
+
 ## Grid Layout
 
 Create complex, two-dimensional layouts with CSS Grid.
@@ -922,6 +1019,10 @@ Create complex, two-dimensional layouts with CSS Grid.
   <div class="bg-indigo-400 p-4">Auto-fit item 3</div>
 </div>
 ```
+
+---
+
+---
 
 ---
 
@@ -988,6 +1089,10 @@ Tailwind uses a mobile-first approach where unprefixed utilities apply to all sc
 
 ---
 
+---
+
+---
+
 ## Theming
 
 Use `dark:` for adding dark mode style.
@@ -1004,6 +1109,10 @@ Use `dark:` for adding dark mode style.
   Dark mode aware button
 </button>
 ```
+
+---
+
+---
 
 ---
 
@@ -1106,3 +1215,547 @@ You can create custom animations using Tailwind's animation utilities and keyfra
 ```
 
 ---
+
+## Portfolio Website
+
+A comprehensive guide to building a professional responsive mobile-first portfolio website using HTML and Tailwind CSS.
+
+### Project Structure
+
+```text
+project/
+├── index.html
+└── images/
+    ├── profile.png
+    ├── bg.jpg
+    └── photo.jpg
+```
+
+---
+
+### HTML Setup with Tailwind CDN
+
+Create `index.html`:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bidur Sapkota - Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              playfair: ['"Playfair Display"', "serif"],
+              quicksand: ['"Quicksand"', "sans-serif"],
+            },
+            colors: {
+              primary: "#2c98f0",
+              secondary: "#ec5453",
+              tertiary: "#f9bf3f",
+              quaternary: "#a84cb8",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body class="font-quicksand m-0 md:ml-[300px]">
+    <!-- Content goes here -->
+  </body>
+</html>
+```
+
+---
+
+### Sidebar Navigation
+
+Add before closing `</body>` tag:
+
+```html
+<!-- Sidebar Hamburger -->
+<nav class="fixed top-0 left-0 z-50">
+  <div
+    class="p-[30px_15px] cursor-pointer transition-transform duration-500 md:hidden"
+    id="hamburger"
+  >
+    <div class="flex flex-col justify-between w-[30px] h-[15px]">
+      <div class="w-[30px] h-[2px] bg-black"></div>
+      <div class="w-[30px] h-[2px] bg-black"></div>
+      <div class="w-[30px] h-[2px] bg-black"></div>
+    </div>
+  </div>
+
+  <!-- Sidebar Content -->
+  <div
+    class="w-[300px] h-screen bg-[#f2f3f7] fixed top-0 -left-[300px] md:left-0 overflow-y-scroll transition-transform duration-500 flex flex-col items-center z-50"
+    id="sidebarContent"
+  >
+    <img
+      class="w-[150px] h-[150px] object-cover rounded-full mt-[50px] mb-[30px]"
+      src="images/profile.png"
+      alt="Profile Image"
+    />
+
+    <h1
+      class="text-[22px] text-black mb-[7.5px] font-playfair font-bold capitalize"
+    >
+      Bidur Sapkota
+    </h1>
+
+    <h2 class="text-[12px] font-normal uppercase">
+      <span class="text-primary">Developer</span>
+      <span class="text-black/70"> in Nepal</span>
+    </h2>
+
+    <ul class="flex flex-col items-center mt-[30px] mb-[50px]">
+      <a
+        href="#hero"
+        class="text-[12px] tracking-wider p-[2px] mb-[10px] uppercase text-black/70 relative cursor-pointer hover:after:w-[120%] after:content-[''] after:w-0 after:h-[1px] after:bg-primary after:absolute after:top-[calc(100%+2px)] after:left-1/2 after:-translate-x-1/2 after:transition-all after:ease-in after:duration-200"
+      >
+        home
+      </a>
+      <a
+        href="#about"
+        class="text-[12px] tracking-wider p-[2px] mb-[10px] uppercase text-black/70 relative cursor-pointer hover:after:w-[120%] after:content-[''] after:w-0 after:h-[1px] after:bg-primary after:absolute after:top-[calc(100%+2px)] after:left-1/2 after:-translate-x-1/2 after:transition-all after:ease-in after:duration-200"
+      >
+        about
+      </a>
+      <a
+        href="#skills"
+        class="text-[12px] tracking-wider p-[2px] mb-[10px] uppercase text-black/70 relative cursor-pointer hover:after:w-[120%] after:content-[''] after:w-0 after:h-[1px] after:bg-primary after:absolute after:top-[calc(100%+2px)] after:left-1/2 after:-translate-x-1/2 after:transition-all after:ease-in after:duration-200"
+      >
+        skills
+      </a>
+      <a
+        href="#contact"
+        class="text-[12px] tracking-wider p-[2px] mb-[10px] uppercase text-black/70 relative cursor-pointer hover:after:w-[120%] after:content-[''] after:w-0 after:h-[1px] after:bg-primary after:absolute after:top-[calc(100%+2px)] after:left-1/2 after:-translate-x-1/2 after:transition-all after:ease-in after:duration-200"
+      >
+        contact
+      </a>
+    </ul>
+
+    <p class="px-5 mb-[30px] text-black/50 text-center text-[12px] leading-[2]">
+      &copy; 2024 All rights reserved | Made with &#128150; by
+      <span class="text-primary">Bidur</span>
+    </p>
+  </div>
+</nav>
+
+<script>
+  const hamburger = document.getElementById("hamburger");
+  const sidebarContent = document.getElementById("sidebarContent");
+
+  hamburger.addEventListener("click", () => {
+    hamburger.classList.toggle("translate-x-[300px]");
+    sidebarContent.classList.toggle("translate-x-[300px]");
+  });
+</script>
+```
+
+---
+
+### Hero Section
+
+Add after the opening `<body>` tag:
+
+```html
+<section
+  id="hero"
+  class="bg-[#efe7ec] h-screen flex flex-col justify-center items-start px-[30px] bg-[url('images/photo.jpg')] bg-no-repeat bg-right-bottom bg-contain"
+>
+  <h1 class="font-playfair text-[28px] leading-[1.3] font-bold mb-5">
+    Hi! <br />
+    I am Bidur, <br />
+    Full Stack Developer
+  </h1>
+
+  <h2 class="font-quicksand leading-[1.5] mb-[50px] font-light text-black">
+    Electronics, Communication and Information Engineer
+  </h2>
+
+  <button
+    class="w-[300px] text-[12px] tracking-[2px] font-normal py-[10px] px-[15px] uppercase font-quicksand rounded-sm border border-black cursor-pointer bg-transparent hover:bg-black hover:text-white transition-colors"
+  >
+    Download CV <i class="fa fa-download"></i>
+  </button>
+</section>
+```
+
+---
+
+### About Section
+
+```html
+<section id="about" class="mt-[100px] px-[15px]">
+  <!-- Section Title -->
+  <span
+    class="block mb-[15px] text-[10px] uppercase text-[#999999] font-medium tracking-[5px]"
+  >
+    about us
+  </span>
+
+  <h2
+    class="mb-[45px] text-[18px] font-bold uppercase tracking-[5px] leading-[1.8] text-black font-playfair"
+  >
+    who am i?
+  </h2>
+
+  <!-- Description -->
+  <p
+    class="font-quicksand font-normal leading-[1.8] text-black/70 text-base mb-[10px]"
+  >
+    <strong>Hi! I am Your Name</strong>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum, sint
+    dolorem. Animi nemo officia dolores harum.
+  </p>
+
+  <p
+    class="font-quicksand font-normal leading-[1.8] text-black/70 text-base mb-[40px]"
+  >
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius soluta
+    laudantium, illo iusto aliquid recusandae.
+  </p>
+
+  <!-- Skills Grid -->
+  <div class="md:flex md:justify-between md:gap-[30px]">
+    <div
+      class="text-white border-b-2 border-primary p-6 shadow-[0px_0px_56px_-8px_rgba(0,0,0,0.17)] mb-[50px] flex-grow"
+    >
+      <i class="fa-solid fa-ear-listen mb-5 text-primary text-[30px]"></i>
+      <h3
+        class="text-base font-quicksand font-medium text-black mb-[30px] capitalize"
+      >
+        Graphic design
+      </h3>
+    </div>
+
+    <div
+      class="text-white border-b-2 border-secondary p-6 shadow-[0px_0px_56px_-8px_rgba(0,0,0,0.17)] mb-[50px] flex-grow"
+    >
+      <i class="fa-solid fa-globe mb-5 text-secondary text-[30px]"></i>
+      <h3
+        class="text-base font-quicksand font-medium text-black mb-[30px] capitalize"
+      >
+        web design
+      </h3>
+    </div>
+
+    <div
+      class="text-white border-b-2 border-tertiary p-6 shadow-[0px_0px_56px_-8px_rgba(0,0,0,0.17)] mb-[50px] flex-grow"
+    >
+      <i class="fa-solid fa-database mb-5 text-tertiary text-[30px]"></i>
+      <h3
+        class="text-base font-quicksand font-medium text-black mb-[30px] capitalize"
+      >
+        Software
+      </h3>
+    </div>
+
+    <div
+      class="text-white border-b-2 border-quaternary p-6 shadow-[0px_0px_56px_-8px_rgba(0,0,0,0.17)] mb-[50px] flex-grow"
+    >
+      <i class="fa-solid fa-mobile mb-5 text-quaternary text-[30px]"></i>
+      <h3
+        class="text-base font-quicksand font-medium text-black mb-[30px] capitalize"
+      >
+        application
+      </h3>
+    </div>
+  </div>
+
+  <!-- Happy Section -->
+  <div class="p-[30px] bg-tertiary">
+    <h2
+      class="font-playfair text-black font-normal mb-[30px] leading-[1.5] text-[30px]"
+    >
+      I am happy to know you that 300+ projects done successfully!
+    </h2>
+    <button
+      class="font-quicksand text-base font-normal text-black uppercase tracking-wider border border-black py-[2px] px-[10px] bg-transparent hover:bg-black hover:text-white transition-colors cursor-pointer"
+    >
+      hire me
+    </button>
+  </div>
+</section>
+```
+
+---
+
+### Work Statistics Section
+
+```html
+<section
+  id="work__count"
+  class="bg-[url('images/bg.jpg')] bg-fixed bg-cover bg-center bg-no-repeat py-[70px] px-[15px] mt-[100px] relative after:content-[''] after:absolute after:top-0 after:left-0 after:right-0 after:bottom-0 after:bg-black/40 after:z-0"
+>
+  <span
+    class="block text-center z-10 relative text-[40px] font-quicksand font-bold mb-5 text-white"
+  >
+    309
+  </span>
+  <span
+    class="block text-center z-10 relative text-[14px] tracking-[5px] uppercase font-quicksand font-normal mb-[40px] text-white/70"
+  >
+    cups of coffee
+  </span>
+
+  <span
+    class="block text-center z-10 relative text-[40px] font-quicksand font-bold mb-5 text-white"
+  >
+    356
+  </span>
+  <span
+    class="block text-center z-10 relative text-[14px] tracking-[5px] uppercase font-quicksand font-normal mb-[40px] text-white/70"
+  >
+    projects
+  </span>
+
+  <span
+    class="block text-center z-10 relative text-[40px] font-quicksand font-bold mb-5 text-white"
+  >
+    30
+  </span>
+  <span
+    class="block text-center z-10 relative text-[14px] tracking-[5px] uppercase font-quicksand font-normal mb-[40px] text-white/70"
+  >
+    clients
+  </span>
+
+  <span
+    class="block text-center z-10 relative text-[40px] font-quicksand font-bold mb-5 text-white"
+  >
+    10
+  </span>
+  <span
+    class="block text-center z-10 relative text-[14px] tracking-[5px] uppercase font-quicksand font-normal mb-[40px] text-white/70"
+  >
+    partners
+  </span>
+</section>
+```
+
+---
+
+### Skills Section
+
+```html
+<section id="skills" class="mt-[100px] px-[15px]">
+  <!-- Section Title -->
+  <span
+    class="block mb-[15px] text-[10px] uppercase text-[#999999] font-medium tracking-[5px]"
+  >
+    my speciality
+  </span>
+
+  <span
+    class="block mb-[45px] text-[18px] font-bold uppercase tracking-[5px] leading-[1.8] text-black font-playfair"
+  >
+    my skills
+  </span>
+
+  <p
+    class="font-quicksand text-black/70 font-normal leading-[1.8] mt-[50px] mb-[15px]"
+  >
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt maiores
+    ducimus id consequatur? Natus obcaecati.
+  </p>
+
+  <!-- Skills Grid -->
+  <div class="md:grid md:grid-cols-2 md:gap-[30px]">
+    <!-- Photoshop -->
+    <div class="mb-5">
+      <span
+        class="text-base font-quicksand mb-[10px] text-black font-normal block"
+      >
+        Photoshop
+      </span>
+      <div class="bg-[#f2f3f7] rounded-lg">
+        <div
+          class="w-[75%] h-[6px] bg-primary rounded-lg relative after:content-[''] after:absolute after:right-0 after:-top-[2px] after:w-[10px] after:h-[10px] after:rounded-full after:bg-primary"
+        >
+          <span
+            class="absolute -top-[22px] right-0 text-primary text-[12px] leading-[1.2] font-semibold"
+          >
+            75%
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- React Js -->
+    <div class="mb-5">
+      <span
+        class="text-base font-quicksand mb-[10px] text-black font-normal block"
+      >
+        React Js
+      </span>
+      <div class="bg-[#f2f3f7] rounded-lg">
+        <div
+          class="w-[60%] h-[6px] bg-secondary rounded-lg relative after:content-[''] after:absolute after:right-0 after:-top-[2px] after:w-[10px] after:h-[10px] after:rounded-full after:bg-secondary"
+        >
+          <span
+            class="absolute -top-[22px] right-0 text-secondary text-[12px] leading-[1.2] font-semibold"
+          >
+            60%
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- HTML5 -->
+    <div class="mb-5">
+      <span
+        class="text-base font-quicksand mb-[10px] text-black font-normal block"
+      >
+        HTML5
+      </span>
+      <div class="bg-[#f2f3f7] rounded-lg">
+        <div
+          class="w-[85%] h-[6px] bg-tertiary rounded-lg relative after:content-[''] after:absolute after:right-0 after:-top-[2px] after:w-[10px] after:h-[10px] after:rounded-full after:bg-tertiary"
+        >
+          <span
+            class="absolute -top-[22px] right-0 text-tertiary text-[12px] leading-[1.2] font-semibold"
+          >
+            85%
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- CSS3 -->
+    <div class="mb-5">
+      <span
+        class="text-base font-quicksand mb-[10px] text-black font-normal block"
+      >
+        CSS3
+      </span>
+      <div class="bg-[#f2f3f7] rounded-lg">
+        <div
+          class="w-[90%] h-[6px] bg-quaternary rounded-lg relative after:content-[''] after:absolute after:right-0 after:-top-[2px] after:w-[10px] after:h-[10px] after:rounded-full after:bg-quaternary"
+        >
+          <span
+            class="absolute -top-[22px] right-0 text-quaternary text-[12px] leading-[1.2] font-semibold"
+          >
+            90%
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wordpress -->
+    <div class="mb-5">
+      <span
+        class="text-base font-quicksand mb-[10px] text-black font-normal block"
+      >
+        Wordpress
+      </span>
+      <div class="bg-[#f2f3f7] rounded-lg">
+        <div
+          class="w-[70%] h-[6px] bg-[#2fa499] rounded-lg relative after:content-[''] after:absolute after:right-0 after:-top-[2px] after:w-[10px] after:h-[10px] after:rounded-full after:bg-[#2fa499]"
+        >
+          <span
+            class="absolute -top-[22px] right-0 text-[#2fa499] text-[12px] leading-[1.2] font-semibold"
+          >
+            70%
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEO -->
+    <div class="mb-5">
+      <span
+        class="text-base font-quicksand mb-[10px] text-black font-normal block"
+      >
+        SEO
+      </span>
+      <div class="bg-[#f2f3f7] rounded-lg">
+        <div
+          class="w-[80%] h-[6px] bg-[#4054b2] rounded-lg relative after:content-[''] after:absolute after:right-0 after:-top-[2px] after:w-[10px] after:h-[10px] after:rounded-full after:bg-[#4054b2]"
+        >
+          <span
+            class="absolute -top-[22px] right-0 text-[#4054b2] text-[12px] leading-[1.2] font-semibold"
+          >
+            80%
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+```
+
+---
+
+### Contact Form Section
+
+```html
+<section id="contact" class="mt-[100px] px-[15px]">
+  <!-- Section Title -->
+  <span
+    class="block mb-[15px] text-[10px] uppercase text-[#999999] font-medium tracking-[5px]"
+  >
+    get in touch
+  </span>
+
+  <h2
+    class="mb-[45px] text-[18px] font-bold uppercase tracking-[5px] leading-[1.8] text-black font-playfair"
+  >
+    contact
+  </h2>
+
+  <form id="contactForm" class="w-full">
+    <input
+      type="text"
+      placeholder="Name"
+      id="name"
+      name="name"
+      class="h-[54px] w-full font-quicksand text-base font-normal py-[10px] px-5 leading-[1.4] mb-[15px] bg-[#f2f3f7] border-none outline-none"
+    />
+
+    <textarea
+      id="message"
+      name="message"
+      placeholder="Message"
+      rows="4"
+      class="resize-y h-[130px] w-full font-quicksand text-base font-normal py-[10px] px-5 leading-[1.4] mb-[15px] bg-[#f2f3f7] border-none outline-none"
+    ></textarea>
+
+    <button
+      class="cursor-pointer bg-primary text-white mb-[100px] text-[12px] uppercase font-normal font-quicksand tracking-wider rounded-sm py-2 px-[15px] border-none hover:bg-primary/90 transition-colors"
+      type="submit"
+    >
+      Send Message
+    </button>
+  </form>
+</section>
+```
