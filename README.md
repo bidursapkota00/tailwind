@@ -32,7 +32,8 @@
 24. [Media Query](#media-query)
 25. [Theming](#theming)
 26. [Animation](#animation)
-27. [Portfolio Website](#portfolio-website)
+27. [Resume](#resume)
+28. [Portfolio Website](#portfolio-website)
 
 ## Portfolio Project Output
 
@@ -1224,6 +1225,989 @@ You can create custom animations using Tailwind's animation utilities and keyfra
 
 ---
 
+---
+
+---
+
+## Resume
+
+A comprehensive guide to building a professional Resume using HTML and Tailwind CSS.
+
+### Project Structure
+
+```text
+resume/
+└── index.html
+```
+
+### HTML Setup with Tailwind CDN
+
+Create `index.html`:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bidur Sapkota - Resume</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              lato: ['"Lato"', "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      /* Print styles are kept as they are not utility-based */
+      @media print {
+        @page {
+          size: 210mm 1050mm;
+        }
+      }
+    </style>
+  </head>
+  <body class="font-lato m-0">
+    <main class="w-[210mm] p-[30px] bg-white">
+      <!-- content -->
+    </main>
+  </body>
+</html>
+```
+
+---
+
+### Add Header
+
+Add header inside `<main>`
+
+```html
+<header class="text-center mb-6">
+  <h1 class="text-[3.5rem] m-0 leading-[1.1]">
+    <span class="font-light text-[#555]">Bidur</span>
+    <strong class="font-bold text-[#111]">Sapkota</strong>
+  </h1>
+  <p
+    class="text-[0.8rem] font-bold text-[rgb(220,53,34)] uppercase tracking-[0.15em] mt-2"
+  >
+    <span
+      class="inline-block after:inline-block after:content-[''] after:w-[1ch] last:after:hidden first-letter:text-[1.1rem] first-letter:font-medium"
+      >Lecturer</span
+    >
+  </p>
+</header>
+```
+
+---
+
+### Add Contact Info
+
+Add after `</header>`
+
+```html
+<section class="text-center text-[0.9rem] text-[#444] mb-6">
+  <p class="my-1">Chunikhel - Lalitpur, Nepal</p>
+  <div class="flex justify-center items-center flex-wrap gap-3 mt-3">
+    <a
+      href="tel:(+977) 9865711881"
+      class="flex items-center gap-[0.35rem] no-underline text-inherit"
+    >
+      <i class="fas fa-phone-alt text-[0.8rem] text-[#333]"></i>
+      (+977) 9865711881
+    </a>
+    <span class="text-black">|</span>
+    <a
+      href="mailto:bidursapkota00@gmail.com"
+      class="flex items-center gap-[0.35rem] no-underline text-inherit"
+    >
+      <i class="fas fa-envelope text-[0.8rem] text-[#333]"></i>
+      bidursapkota00@gmail.com
+    </a>
+  </div>
+  <div class="flex justify-center items-center flex-wrap gap-3 mt-3">
+    <a
+      href="https://www.linkedin.com/in/bidur-sapkota-b204142a8/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="flex items-center gap-[0.35rem] no-underline text-inherit"
+    >
+      <i class="fab fa-linkedin-in text-[0.8rem] text-[#333]"></i>
+      Linkedin
+    </a>
+    <span class="text-black">|</span>
+    <a
+      href="https://github.com/bidursapkota00"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="flex items-center gap-[0.35rem] no-underline text-inherit"
+    >
+      <i class="fab fa-github text-[0.8rem] text-[#333]"></i> Github
+    </a>
+    <span class="text-black">|</span>
+    <a
+      href="https://www.bidursapkota.com.np/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="flex items-center gap-[0.35rem] no-underline text-inherit"
+    >
+      <i class="fas fa-globe text-[0.8rem] text-[#333]"></i> Portfolio
+    </a>
+  </div>
+</section>
+```
+
+---
+
+### Add Quoute
+
+Add after contact `</section>`
+
+```html
+<blockquote
+  class="text-center italic text-base text-[#555] my-8 p-0 border-none"
+>
+  <p>"Be the change that you want to see in the world."</p>
+</blockquote>
+```
+
+---
+
+### Add Summary
+
+Add after `</blockquote>`
+
+```html
+<section class="mt-8">
+  <div class="flex items-center mb-4">
+    <h2
+      class="text-[1.8rem] font-bold text-[#111] m-0 pr-[0.4rem] whitespace-nowrap"
+    >
+      <span class="text-[rgb(220,53,34)]">Sum</span>mary
+    </h2>
+    <div class="flex-grow h-[2px] bg-[#555] translate-y-[0.6rem]"></div>
+  </div>
+  <p class="text-base leading-relaxed text-[#333] text-justify font-light">
+    Electronics, Communication and Information Engineering graduate with two and
+    half years of teaching experience and expertise in web and mobile app
+    development, embedded systems, and full-stack solutions. Currently working
+    as a Lecturer at Asian College of Higher Studies, with proven skills in
+    academic instruction and student mentorship. Former Web Developer at
+    Dallotech, where I delivered dynamic, responsive websites using Next.js,
+    GSAP, and API integrations.
+  </p>
+</section>
+```
+
+---
+
+### Add Education
+
+Add after summary `</section>`
+
+```html
+<section class="mt-8">
+  <div class="flex items-center mb-4">
+    <h2
+      class="text-[1.8rem] font-bold text-[#111] m-0 pr-[0.4rem] whitespace-nowrap"
+    >
+      <span class="text-[rgb(220,53,34)]">Edu</span>cation
+    </h2>
+    <div class="flex-grow h-[2px] bg-[#555] translate-y-[0.6rem]"></div>
+  </div>
+
+  <div class="flex flex-col gap-6">
+    <div class="flex justify-between items-start">
+      <div>
+        <h3 class="text-[1.2rem] font-bold text-[#333] m-0 mb-[0.25rem]">
+          Hindu vidhya-peeth Nepal
+        </h3>
+        <p
+          class="text-[0.8rem] font-bold text-[#555] uppercase tracking-[0.05em] m-0"
+        >
+          <span class="text-base">S</span>EE &nbsp;
+        </p>
+        <p
+          class="mt-[0.35rem] mb-1 ml-[15px] leading-tight text-justify font-light text-[#444]"
+        >
+          Acquired GPA: 3.8
+        </p>
+      </div>
+      <div class="text-right shrink-0 min-w-[150px]">
+        <p class="text-base italic text-[rgb(220,53,34)] m-0 font-light">
+          Thali, Kathmandu
+        </p>
+        <p class="text-[0.9rem] text-[#777] m-0 font-light">2015 - 2016</p>
+      </div>
+    </div>
+
+    <div class="flex justify-between items-start">
+      <div>
+        <h3 class="text-[1.2rem] font-bold text-[#333] m-0 mb-[0.25rem]">
+          Advanced H.S.S
+        </h3>
+        <p
+          class="text-[0.8rem] font-bold text-[#555] uppercase tracking-[0.05em] m-0"
+        >
+          <span class="text-base">I</span>NTERMEDIATE &nbsp;
+          <span class="text-base">I</span>N &nbsp;
+          <span class="text-base">S</span>CIENCE &nbsp;
+        </p>
+        <p
+          class="mt-[0.35rem] mb-1 ml-[15px] leading-tight text-justify font-light text-[#444]"
+        >
+          Acquired GPA: 3.61
+        </p>
+      </div>
+      <div class="text-right shrink-0 min-w-[150px]">
+        <p class="text-base italic text-[rgb(220,53,34)] m-0 font-light">
+          Kumaripati, Lalitpur
+        </p>
+        <p class="text-[0.9rem] text-[#777] m-0 font-light">2016 - 2018</p>
+      </div>
+    </div>
+
+    <div class="flex justify-between items-start">
+      <div>
+        <h3 class="text-[1.2rem] font-bold text-[#333] m-0 mb-[0.25rem]">
+          National College of Engineering
+        </h3>
+        <p
+          class="text-[0.8rem] font-bold text-[#555] uppercase tracking-[0.05em] m-0"
+        >
+          <span class="text-base">B</span>EI &nbsp;
+        </p>
+        <p
+          class="mt-[0.35rem] mb-1 ml-[15px] leading-tight text-justify font-light text-[#444]"
+        >
+          Acquired Percentage: 77.38 %
+        </p>
+      </div>
+      <div class="text-right shrink-0 min-w-[150px]">
+        <p class="text-base italic text-[rgb(220,53,34)] m-0 font-light">
+          Talchhikhel, Lalitpur
+        </p>
+        <p class="text-[0.9rem] text-[#777] m-0 font-light">2018 - 2023</p>
+      </div>
+    </div>
+  </div>
+</section>
+```
+
+---
+
+### Add Experience
+
+Add after education `</section>`
+
+```html
+<section class="mt-8">
+  <div class="flex items-center mb-4">
+    <h2
+      class="text-[1.8rem] font-bold text-[#111] m-0 pr-[0.4rem] whitespace-nowrap"
+    >
+      <span class="text-[rgb(220,53,34)]">Work</span> Experience
+    </h2>
+    <div class="flex-grow h-[2px] bg-[#555] translate-y-[0.6rem]"></div>
+  </div>
+
+  <div class="flex flex-col gap-6">
+    <div class="flex flex-col gap-1">
+      <div class="flex justify-between items-start">
+        <div>
+          <h3 class="text-[1.2rem] font-bold text-[#333] m-0">
+            Asian College of Higher Studies
+          </h3>
+        </div>
+        <div class="text-right shrink-0 min-w-[150px]">
+          <p class="text-base italic text-[rgb(220,53,34)] m-0 font-light">
+            Ekantakuna, Lalitpur
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-between items-start">
+        <div>
+          <p
+            class="text-[0.8rem] font-bold text-[#555] uppercase tracking-[0.05em] m-0"
+          >
+            <span class="text-base">L</span>ecturer&nbsp;
+          </p>
+        </div>
+        <div class="text-right shrink-0 min-w-[150px]">
+          <p class="text-[0.9rem] text-[#777] m-0 font-light">
+            Sep 2023 to Current
+          </p>
+        </div>
+      </div>
+      <ul class="list-disc mt-3 pl-5 text-[#444]">
+        <li class="mb-1 leading-tight text-justify font-light">
+          Preparing and delivering lectures, tutorials, workshops, and seminars.
+        </li>
+        <li class="mb-1 leading-tight text-justify font-light">
+          Collaborating with other academics to improve teaching methods and
+          knowledge base.
+        </li>
+        <li class="mb-1 leading-tight text-justify font-light">
+          Setting and grading assignments, tests, and exams.
+        </li>
+        <li class="mb-1 leading-tight text-justify font-light">
+          Supervising students on their projects.
+        </li>
+        <li class="mb-1 leading-tight text-justify font-light">
+          Providing support to students and other colleagues.
+        </li>
+        <li class="mb-1 leading-tight text-justify font-light">
+          Staying current by reading widely and producing published work in the
+          field.
+        </li>
+      </ul>
+    </div>
+
+    <div class="flex flex-col gap-1">
+      <div class="flex justify-between items-start">
+        <div>
+          <h3 class="text-[1.2rem] font-bold text-[#333] m-0">
+            National College of Engineering
+          </h3>
+        </div>
+        <div class="text-right shrink-0 min-w-[150px]">
+          <p class="text-base italic text-[rgb(220,53,34)] m-0 font-light">
+            Talchhikhel, Lalitpur
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-between items-start">
+        <div>
+          <p
+            class="text-[0.8rem] font-bold text-[#555] uppercase tracking-[0.05em] m-0"
+          >
+            <span class="text-base">T</span>eaching&nbsp;
+            <span class="text-base">A</span>ssistant&nbsp;
+          </p>
+        </div>
+        <div class="text-right shrink-0 min-w-[150px]">
+          <p class="text-[0.9rem] text-[#777] m-0 font-light">
+            May 2025 to Current
+          </p>
+        </div>
+      </div>
+      <ul class="list-disc mt-3 pl-5 text-[#444]">
+        <li class="mb-1 leading-tight text-justify font-light">
+          Delivering lab lectures and tutorials
+        </li>
+        <li class="mb-1 leading-tight text-justify font-light">
+          Setting and grading assignments, tests, and exams.
+        </li>
+        <li class="mb-1 leading-tight text-justify font-light">
+          Providing support to students and other colleagues.
+        </li>
+      </ul>
+    </div>
+
+    <div class="flex flex-col gap-1">
+      <div class="flex justify-between items-start">
+        <div>
+          <h3 class="text-[1.2rem] font-bold text-[#333] m-0">
+            Asian College of Higher Studies
+          </h3>
+        </div>
+        <div class="text-right shrink-0 min-w-[150px]">
+          <p class="text-base italic text-[rgb(220,53,34)] m-0 font-light">
+            Ekantakuna, Lalitpur
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-between items-start">
+        <div>
+          <p
+            class="text-[0.8rem] font-bold text-[#555] uppercase tracking-[0.05em] m-0"
+          >
+            <span class="text-base">W</span>eb&nbsp;
+            <span class="text-base">D</span>evelopment&nbsp;
+            <span class="text-base">T</span>rainer&nbsp;
+          </p>
+        </div>
+        <div class="text-right shrink-0 min-w-[150px]">
+          <p class="text-[0.9rem] text-[#777] m-0 font-light">
+            Sep 2023 to Current
+          </p>
+        </div>
+      </div>
+      <ul class="list-disc mt-3 pl-5 text-[#444]">
+        <li class="mb-1 leading-tight text-justify font-light">
+          Preparing codes for HTML, CSS, Js, Ts, React, Node, Express, Database
+        </li>
+        <li class="mb-1 leading-tight text-justify font-light">
+          Fostering project based learning
+        </li>
+        <li class="mb-1 leading-tight text-justify font-light">
+          Staying current by reading widely and producing published work in the
+          field.
+        </li>
+      </ul>
+    </div>
+
+    <div class="flex flex-col gap-1">
+      <div class="flex justify-between items-start">
+        <div>
+          <h3 class="text-[1.2rem] font-bold text-[#333] m-0">
+            Dallotech pvt. ltd.
+          </h3>
+        </div>
+        <div class="text-right shrink-0 min-w-[150px]">
+          <p class="text-base italic text-[rgb(220,53,34)] m-0 font-light">
+            Khumaltar, Lalitpur
+          </p>
+        </div>
+      </div>
+      <div class="flex justify-between items-start">
+        <div>
+          <p
+            class="text-[0.8rem] font-bold text-[#555] uppercase tracking-[0.05em] m-0"
+          >
+            <span class="text-base">W</span>eb&nbsp;
+            <span class="text-base">D</span>eveloper&nbsp;
+          </p>
+        </div>
+        <div class="text-right shrink-0 min-w-[150px]">
+          <p class="text-[0.9rem] text-[#777] m-0 font-light">
+            Oct 2021 to Jun 2022
+          </p>
+        </div>
+      </div>
+      <ul class="list-disc mt-3 pl-5 text-[#444]">
+        <li class="mb-1 leading-tight text-justify font-light">
+          Develop full stack websites with Nextjs
+        </li>
+        <li class="mb-1 leading-tight text-justify font-light">
+          Worked on projects like Pdf generation, Webflow, Landing Pages, Online
+          job Application
+        </li>
+        <li class="mb-1 leading-tight text-justify font-light">
+          GSAP Animations, FullStack Development
+        </li>
+        <li class="mb-1 leading-tight text-justify font-light">
+          Convert figma design to code
+        </li>
+        <li class="mb-1 leading-tight text-justify font-light">
+          API Integration
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+```
+
+---
+
+### Add Skills
+
+Add after experience `</section>`
+
+```html
+<section class="mt-8">
+  <div class="flex items-center mb-4">
+    <h2
+      class="text-[1.8rem] font-bold text-[#111] m-0 pr-[0.4rem] whitespace-nowrap"
+    >
+      <span class="text-[rgb(220,53,34)]">Ski</span>lls
+    </h2>
+    <div class="flex-grow h-[2px] bg-[#555] translate-y-[0.6rem]"></div>
+  </div>
+
+  <div class="grid grid-cols-[auto_1fr] gap-x-6 gap-y-1.5 items-start">
+    <div class="font-bold text-[#555] text-right leading-relaxed text-base">
+      Operating System
+    </div>
+    <div class="text-base text-[#555] text-left leading-relaxed font-light">
+      Ubuntu, Windows
+    </div>
+
+    <div class="font-bold text-[#555] text-right leading-relaxed text-base">
+      Microsoft Office Package
+    </div>
+    <div class="text-base text-[#555] text-left leading-relaxed font-light">
+      MS Word, MS PowerPoint, MS Excel, MS Access
+    </div>
+
+    <div class="font-bold text-[#555] text-right leading-relaxed text-base">
+      Programming
+    </div>
+    <div class="text-base text-[#555] text-left leading-relaxed font-light">
+      JavaScript, TypeScript, Python, C, C++, PHP, Java, Dart, Embedded
+      programming in ESP8266 microcontroller, HTML, CSS
+    </div>
+
+    <div class="font-bold text-[#555] text-right leading-relaxed text-base">
+      Library & Framework
+    </div>
+    <div class="text-base text-[#555] text-left leading-relaxed font-light">
+      React.js, Next.js, Node.js, Express.js, Nest.js, React Native, FastAPI,
+      Django, Flutter, Wordpress
+    </div>
+
+    <div class="font-bold text-[#555] text-right leading-relaxed text-base">
+      Cloud
+    </div>
+    <div class="text-base text-[#555] text-left leading-relaxed font-light">
+      GCP, AWS
+    </div>
+
+    <div class="font-bold text-[#555] text-right leading-relaxed text-base">
+      Database
+    </div>
+    <div class="text-base text-[#555] text-left leading-relaxed font-light">
+      MS-SQL, MySQL, MongoDB, PostgreSQL
+    </div>
+
+    <div class="font-bold text-[#555] text-right leading-relaxed text-base">
+      Graphic Designing
+    </div>
+    <div class="text-base text-[#555] text-left leading-relaxed font-light">
+      Photoshop, Figma
+    </div>
+
+    <div class="font-bold text-[#555] text-right leading-relaxed text-base">
+      IDE
+    </div>
+    <div class="text-base text-[#555] text-left leading-relaxed font-light">
+      Visual Studio Code, Jupyter Notebook
+    </div>
+
+    <div class="font-bold text-[#555] text-right leading-relaxed text-base">
+      Languages
+    </div>
+    <div class="text-base text-[#555] text-left leading-relaxed font-light">
+      Nepali, English, Newari
+    </div>
+  </div>
+</section>
+```
+
+---
+
+### Add Projects
+
+Add after skills `</section>`
+
+```html
+<section class="mt-8">
+  <div class="flex items-center mb-4">
+    <h2
+      class="text-[1.8rem] font-bold text-[#111] m-0 pr-[0.4rem] whitespace-nowrap"
+    >
+      <span class="text-[rgb(220,53,34)]">Pro</span>jects
+    </h2>
+    <div class="flex-grow h-[2px] bg-[#555] translate-y-[0.6rem]"></div>
+  </div>
+
+  <div class="flex flex-col gap-6">
+    <!-- Project 1 -->
+    <div class="flex flex-col">
+      <a
+        href="https://www.evereuser.co.uk/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="flex items-center gap-[1ch] mb-2 no-underline"
+      >
+        <h3 class="text-[1.2rem] font-bold text-[#333] m-0">Online Job App</h3>
+        <i
+          class="fa-solid fa-up-right-from-square text-[#555] text-[0.9rem] translate-y-[2px]"
+        ></i>
+      </a>
+      <p
+        class="text-base leading-relaxed text-[#444] text-justify m-0 font-light"
+      >
+        Developed the complete frontend for an online job application platform,
+        implementing user-friendly forms for job posting and applying, and
+        seamlessly integrating APIs with the backend for smooth data
+        communication.
+      </p>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="flex flex-col">
+      <a
+        href="https://dallotech.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="flex items-center gap-[1ch] mb-2 no-underline"
+      >
+        <h3 class="text-[1.2rem] font-bold text-[#333] m-0">Dallotech</h3>
+        <i
+          class="fa-solid fa-up-right-from-square text-[#555] text-[0.9rem] translate-y-[2px]"
+        ></i>
+      </a>
+      <p
+        class="text-base leading-relaxed text-[#444] text-justify m-0 font-light"
+      >
+        Developed a fully dynamic full-stack company landing page for Dallotech,
+        delivering a modern, responsive, and visually engaging web presence.
+      </p>
+    </div>
+  </div>
+</section>
+```
+
+---
+
+### Add Honors
+
+Add after projects </section>
+
+```html
+<section class="mt-8">
+  <div class="flex items-center mb-4">
+    <h2
+      class="text-[1.8rem] font-bold text-[#111] m-0 pr-[0.4rem] whitespace-nowrap"
+    >
+      <span class="text-[rgb(220,53,34)]">Hon</span>ors & Awards
+    </h2>
+    <div class="flex-grow h-[2px] bg-[#555] translate-y-[0.6rem]"></div>
+  </div>
+
+  <div class="flex flex-col gap-6">
+    <div class="flex flex-col">
+      <h3
+        class="text-base font-normal text-[#333] uppercase tracking-[0.05em] m-0 mb-3"
+      >
+        <span class="text-[1.2rem]">N</span>ational&nbsp;
+        <span class="text-[1.2rem]">C</span>ollege&nbsp;
+        <span class="text-[1.2rem]">O</span>f&nbsp;
+        <span class="text-[1.2rem]">E</span>ngineering&nbsp;
+      </h3>
+      <ul class="list-none p-0 m-0 ml-[15px] flex flex-col gap-2">
+        <li class="flex justify-between items-start gap-4">
+          <div class="flex gap-4 font-light text-base">
+            <span class="text-[#333] text-[0.9rem] flex-shrink-0 w-20">
+              2018 - 2023
+            </span>
+            <span class="text-[#333]">
+              <strong class="text-[#555] font-bold">Full Scholarship</strong>
+            </span>
+          </div>
+          <div class="text-right flex-shrink-0 min-w-[100px]"></div>
+        </li>
+        <li class="flex justify-between items-start gap-4">
+          <div class="flex gap-4 font-light text-base">
+            <span class="text-[#333] text-[0.9rem] flex-shrink-0 w-20">
+              2023
+            </span>
+            <span class="text-[#333]">
+              <strong class="text-[#555] font-bold">First Prize</strong>,
+              Hardware Model Exibition
+            </span>
+          </div>
+          <div class="text-right flex-shrink-0 min-w-[100px]"></div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="flex flex-col">
+      <h3
+        class="text-base font-normal text-[#333] uppercase tracking-[0.05em] m-0 mb-3"
+      >
+        <span class="text-[1.2rem]">S</span>ports&nbsp;
+      </h3>
+      <ul class="list-none p-0 m-0 ml-[15px] flex flex-col gap-2">
+        <li class="flex justify-between items-start gap-4">
+          <div class="flex gap-4 font-light text-base">
+            <span class="text-[#333] text-[0.9rem] flex-shrink-0 w-20">
+              2015
+            </span>
+            <span class="text-[#333]">
+              <strong class="text-[#555] font-bold">First Prize</strong>, Table
+              Tennis
+            </span>
+          </div>
+          <div class="text-right flex-shrink-0 min-w-[100px]">
+            <span class="text-base italic text-[rgb(220,53,34)] font-light">
+              Hindu vidhya-peeth Nepal
+            </span>
+          </div>
+        </li>
+        <li class="flex justify-between items-start gap-4">
+          <div class="flex gap-4 font-light text-base">
+            <span class="text-[#333] text-[0.9rem] flex-shrink-0 w-20">
+              2018
+            </span>
+            <span class="text-[#333]">
+              <strong class="text-[#555] font-bold">First Prize</strong>, First
+              Year Only Table Tennis
+            </span>
+          </div>
+          <div class="text-right flex-shrink-0 min-w-[100px]">
+            <span class="text-base italic text-[rgb(220,53,34)] font-light">
+              National College of Engineering
+            </span>
+          </div>
+        </li>
+        <li class="flex justify-between items-start gap-4">
+          <div class="flex gap-4 font-light text-base">
+            <span class="text-[#333] text-[0.9rem] flex-shrink-0 w-20">
+              2025
+            </span>
+            <span class="text-[#333]">
+              <strong class="text-[#555] font-bold">Second Prize</strong>, Table
+              Tennis
+            </span>
+          </div>
+          <div class="text-right flex-shrink-0 min-w-[100px]">
+            <span class="text-base italic text-[rgb(220,53,34)] font-light">
+              Asian College of Higher Studies
+            </span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+```
+
+---
+
+### Add Trainings
+
+Add after honors `</section>`
+
+```html
+<section class="mt-8">
+  <div class="flex items-center mb-4">
+    <h2
+      class="text-[1.8rem] font-bold text-[#111] m-0 pr-[0.4rem] whitespace-nowrap"
+    >
+      <span class="text-[rgb(220,53,34)]">Trai</span>nings
+    </h2>
+    <div class="flex-grow h-[2px] bg-[#555] translate-y-[0.6rem]"></div>
+  </div>
+
+  <ol class="flex flex-col gap-3 pl-7 m-0 list-decimal">
+    <div class="training-item flex justify-between items-start gap-6">
+      <li
+        class="text-[#333] text-base leading-relaxed font-light pl-2 list-decimal marker:font-normal"
+      >
+        <span class="text-base text-[#333]">
+          1 year course on
+          <strong class="font-bold text-[#555]">“Programming in C”</strong>,
+          Advance Academy
+        </span>
+      </li>
+      <span
+        class="text-[rgb(220,53,34)] italic text-[0.9rem] text-right shrink-0 font-light"
+      >
+        2017-2018
+      </span>
+    </div>
+
+    <div class="training-item flex justify-between items-start gap-6">
+      <li
+        class="text-[#333] text-base leading-relaxed font-light pl-2 list-decimal marker:font-normal"
+      >
+        <span class="text-base text-[#333]">
+          20 hours of training on
+          <strong class="font-bold text-[#555]">
+            “MERN Stack Development” </strong
+          >, National College of Engineering
+        </span>
+      </li>
+      <span
+        class="text-[rgb(220,53,34)] italic text-[0.9rem] text-right shrink-0 font-light"
+      >
+        June 2022
+      </span>
+    </div>
+  </ol>
+</section>
+```
+
+---
+
+### Add Academic Projects
+
+Add after trainings `</section>`
+
+```html
+<section class="mt-8">
+  <div class="flex items-center mb-4">
+    <h2
+      class="text-[1.8rem] font-bold text-[#111] m-0 pr-[0.4rem] whitespace-nowrap"
+    >
+      <span class="text-[rgb(220,53,34)]">Aca</span>demic Project Work
+    </h2>
+    <div class="flex-grow h-[2px] bg-[#555] translate-y-[0.6rem]"></div>
+  </div>
+
+  <div class="flex flex-col gap-6">
+    <div class="flex flex-col">
+      <div class="flex justify-between items-start mb-2 gap-4">
+        <h3 class="text-[1.2rem] font-bold text-[#333] m-0">E-commerce</h3>
+        <p
+          class="text-base italic text-[rgb(220,53,34)] m-0 text-right shrink-0 font-light"
+        >
+          National College of Engineering
+        </p>
+      </div>
+      <p
+        class="text-base leading-relaxed text-[#444] text-justify m-0 font-light"
+      >
+        Designed and developed a full-stack web application featuring secure
+        payment gateway integration and an intelligent product recommendation
+        system to enhance user experience. Implemented end-to-end functionality
+        including product management, order tracking, and user authentication.
+      </p>
+    </div>
+
+    <div class="flex flex-col">
+      <div class="flex justify-between items-start mb-2 gap-4">
+        <h3 class="text-[1.2rem] font-bold text-[#333] m-0">
+          Smart Water Meter System
+        </h3>
+        <p
+          class="text-base italic text-[rgb(220,53,34)] m-0 text-right shrink-0 font-light"
+        >
+          National College of Engineering
+        </p>
+      </div>
+      <p
+        class="text-base leading-relaxed text-[#444] text-justify m-0 font-light"
+      >
+        Developed an intelligent water management solution enabling real-time
+        monitoring of household drinking water consumption. The system features
+        a web-based admin dashboard for water providers to manage and analyze
+        usage data, while users can track their consumption and make payments
+        through a dedicated mobile application. Designed and implemented both
+        the hardware sensing module and IoT integration for automated data
+        collection and efficient water resource management.
+      </p>
+    </div>
+  </div>
+</section>
+```
+
+---
+
+### Add References
+
+Add after academic projects `</section>`
+
+```html
+<section class="mt-8">
+  <div class="flex items-center mb-4">
+    <h2
+      class="text-[1.8rem] font-bold text-[#111] m-0 pr-[0.4rem] whitespace-nowrap"
+    >
+      <span class="text-[rgb(220,53,34)]">Refe</span>rences
+    </h2>
+    <div class="flex-grow h-[2px] bg-[#555] translate-y-[0.6rem]"></div>
+  </div>
+
+  <div class="flex flex-col gap-7">
+    <div class="flex justify-between items-start gap-4">
+      <div class="flex flex-col gap-1">
+        <h3 class="text-[1.2rem] font-bold text-[#333] m-0">
+          Academic Coordinator
+        </h3>
+        <p class="text-[0.9rem] text-[#555] uppercase m-0">
+          <span class="text-[1.1rem]">P</span>ranaya&nbsp;
+          <span class="text-[1.1rem]">N</span>akarmi&nbsp;
+        </p>
+        <p class="text-base text-[#333] m-0 font-light ml-4">
+          Asian College of Higher Studies
+        </p>
+        <p class="text-base text-[#333] m-0 font-light ml-4">
+          Email: pranayanakarmi@gmail.com
+        </p>
+      </div>
+
+      <div class="text-right flex-shrink-0 min-w-[150px]">
+        <p class="text-base italic text-[rgb(220,53,34)] m-0 mb-1 font-light">
+          ACHS
+        </p>
+        <p class="text-base text-[#333] m-0 font-light">9841205966</p>
+      </div>
+    </div>
+
+    <div class="flex justify-between items-start gap-4">
+      <div class="flex flex-col gap-1">
+        <h3 class="text-[1.2rem] font-bold text-[#333] m-0">
+          Sr. Lecturer / Coordinator
+        </h3>
+        <p class="text-[0.9rem] text-[#555] uppercase m-0">
+          <span class="text-[1.1rem]">S</span>ubash&nbsp;
+          <span class="text-[1.1rem]">P</span>anday&nbsp;
+        </p>
+        <p class="text-base text-[#333] m-0 font-light ml-4">
+          National College of Engineering
+        </p>
+        <p class="text-base text-[#333] m-0 font-light ml-4">
+          Email: kavrelysubash@gmail.com
+        </p>
+      </div>
+
+      <div class="text-right flex-shrink-0 min-w-[150px]">
+        <p class="text-base italic text-[rgb(220,53,34)] m-0 mb-1 font-light">
+          NCE
+        </p>
+        <p class="text-base text-[#333] m-0 font-light">9851115662</p>
+      </div>
+    </div>
+
+    <div class="flex justify-between items-start gap-4">
+      <div class="flex flex-col gap-1">
+        <h3 class="text-[1.2rem] font-bold text-[#333] m-0">
+          Co-Founder / QA Engineer
+        </h3>
+        <p class="text-[0.9rem] text-[#555] uppercase m-0">
+          <span class="text-[1.1rem]">A</span>nup&nbsp;
+          <span class="text-[1.1rem]">P</span>okhrel&nbsp;
+        </p>
+        <p class="text-base text-[#333] m-0 font-light ml-4">
+          DalloTech Pvt. Ltd.
+        </p>
+        <p class="text-base text-[#333] m-0 font-light ml-4">
+          Email: leo22.anup@gmail.com
+        </p>
+      </div>
+
+      <div class="text-right flex-shrink-0 min-w-[150px]">
+        <p class="text-base italic text-[rgb(220,53,34)] m-0 mb-1 font-light">
+          DalloTech
+        </p>
+        <p class="text-base text-[#333] m-0 font-light">9847481555</p>
+      </div>
+    </div>
+  </div>
+</section>
+```
+
+---
+
+---
+
+---
+
 ## Portfolio Website
 
 A comprehensive guide to building a professional responsive mobile-first portfolio website using HTML and Tailwind CSS.
@@ -1231,7 +2215,7 @@ A comprehensive guide to building a professional responsive mobile-first portfol
 ### Project Structure
 
 ```text
-project/
+portfolio/
 ├── index.html
 └── images/
     ├── profile.png
