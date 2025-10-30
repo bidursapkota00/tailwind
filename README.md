@@ -39,11 +39,15 @@
 
 ![Resume Project Output by Bidur Sapkota](/images/resume-op.jpg "Resume Project Output – Blog by Bidur Sapkota")
 
+---
+
 ![Resume Project Output by Bidur Sapkota](/images/resume-op-2.jpg "Resume Project Output – Blog by Bidur Sapkota")
 
 ## Portfolio Project Output
 
 ![Portfolio Project Output by Bidur Sapkota](/images/portfolio-output.jpg "Portfolio Project Output – Blog by Bidur Sapkota")
+
+---
 
 ---
 
