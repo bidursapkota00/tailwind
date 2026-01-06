@@ -1,8 +1,8 @@
 # Complete TailwindCSS Guide
 
-![Bidur Sapkota](https://www.bidursapkota.com.np/_next/image?url=%2Fimages%2Fprofile3.png&w=48&q=75 "Bidur Sapkota - Developer")&nbsp;[Bidur Sapkota](https://www.bidursapkota.com.np/)
+![Bidur Sapkota](https://www.bidursapkota.com.np/images/gravatar.webp "Bidur Sapkota - Developer")&nbsp;[Bidur Sapkota](https://www.bidursapkota.com.np/)
 
-![TailwindCSS with Portfolio Project Guide by Bidur Sapkota](/images/8-tailwind-css-guide.jpg "TailwindCSS with Portfolio Project Guide – Blog by Bidur Sapkota")
+![TailwindCSS with Portfolio Project Guide by Bidur Sapkota](/images/8-tailwind-css-guide-1200.webp "TailwindCSS with Portfolio Project Guide – Blog by Bidur Sapkota")
 
 ## Table of Contents
 
@@ -37,15 +37,15 @@
 
 ## Resume Project Output
 
-![Resume Project Output by Bidur Sapkota](/images/resume-op.jpg "Resume Project Output – Blog by Bidur Sapkota")
+![Resume Project Output by Bidur Sapkota](/images/resume-op-1200.webp "Resume Project Output – Blog by Bidur Sapkota")
 
 ---
 
-![Resume Project Output by Bidur Sapkota](/images/resume-op-2.jpg "Resume Project Output – Blog by Bidur Sapkota")
+![Resume Project Output by Bidur Sapkota](/images/resume-op-2-1200.webp "Resume Project Output – Blog by Bidur Sapkota")
 
 ## Portfolio Project Output
 
-![Portfolio Project Output by Bidur Sapkota](/images/portfolio-output.jpg "Portfolio Project Output – Blog by Bidur Sapkota")
+![Portfolio Project Output by Bidur Sapkota](/images/portfolio-output-1200.webp "Portfolio Project Output – Blog by Bidur Sapkota")
 
 ---
 
